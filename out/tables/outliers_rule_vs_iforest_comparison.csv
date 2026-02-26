@@ -1,0 +1,11 @@
+metric,value
+rows_total,5820.0
+rule_outliers,265.0
+ml_outliers,291.0
+intersection_rule_and_ml,0.0
+only_rule,265.0
+only_ml,291.0
+rule_outliers_share,0.04553264604810996
+ml_outliers_share,0.05
+intersection_share,0.0
+ml_confirmation_rate_of_rule,0.0

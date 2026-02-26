@@ -1,0 +1,4 @@
+metric,value
+rows_total_clean,5555.0
+rows_iforest_outliers_clean,278.0
+share_iforest_outliers_clean,0.05004500450045005
